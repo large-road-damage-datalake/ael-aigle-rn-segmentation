@@ -4,7 +4,7 @@
     "id": "ael-aigle-rn-segmentation",
     "name": "AEL",
     "short_name": "aigle-rn",
-    "description": "Segmentation packaging of AEL subset AIGLE_RN with pixel-level crack masks for top-down pavement imagery.",
+    "description": "AIGLE_RN is a subset of the AEL crack detection database with pixel-level crack masks for top-down pavement images captured by a road survey vehicle in France.",
     "year": 2016,
     "family_name": "AEL",
     "subset_name": "AIGLE_RN",
@@ -156,7 +156,7 @@
     "temporal_scope": "Published 2016"
   },
   "quality_assurance": {
-    "annotation_quality": "Pixel-level masks provided in AEL database release (37 positive masks and 1 empty background mask AIGLE_RN_F05b.png)",
+    "annotation_quality": "Pixel-level masks provided in AEL database release (37 images with crack masks and 1 with an empty background mask)",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published research dataset"
   },
